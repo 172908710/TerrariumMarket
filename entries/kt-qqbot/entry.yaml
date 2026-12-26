@@ -6,6 +6,11 @@ author: KohakuBlueleaf
 license: Apache-2.0
 framework: ">=2.2.0,<3.0.0"
 versions:
+  - tag: v0.3.4
+    commit: 419746c0d012afe1ca4e48fd48366d77dc631ffe
+    released: "2026-12-27"
+    framework: ">=2.2.0,<4.0.0"
+    notes: "The creature can read what people send: text files, PDFs and pictures, voice messages with the words QQ heard, also when a file is quoted in a group (new tool qq_file). It can send files into groups, answers in a group for 60 minutes instead of 5, and shows the cards QQ sends today. Runs on KohakuTerrarium 3.0 and on 2.2."
   - tag: v0.3.2
     commit: 5c06043ec7961f3b3a9f6f3424b88476c74aec30
     released: "2026-11-26"
