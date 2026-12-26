@@ -6,6 +6,11 @@ author: KohakuBlueleaf
 license: Apache-2.0
 framework: ">=2.2.0,<3.0.0"
 versions:
+  - tag: v0.4.14
+    commit: a30ae3f4c3adf4d82c8302cec145c68a7d29dfa2
+    released: "2026-12-27"
+    framework: ">=2.2.0,<4.0.0"
+    notes: 'After a compaction Claude Code could go on by itself with "Continue from where you left off." and leave your message unread. Now it answers what you wrote. KohakuTerrarium 3.0 also says that Claude is thinking, and when its service is asked again.'
   - tag: v0.4.11
     commit: ff7e25cf0a744e0821af0fe95a56386477268498
     released: "2026-12-25"
