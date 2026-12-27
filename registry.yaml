@@ -1,5 +1,5 @@
 schema_version: 1
-generated: '2026-12-27T12:59:46.702Z'
+generated: '2026-12-27T21:05:21.466Z'
 source: https://raw.githubusercontent.com/Kohaku-Lab/TerrariumMarket/main/registry.yaml
 maintainers:
   - github: Kohaku-Blueleaf
@@ -16,6 +16,11 @@ packages:
     license: Apache-2.0
     framework: '>=2.2.5,<3.0.0'
     versions:
+      - tag: v0.1.6
+        commit: 7d4d49e6227de0b87df7043df5f390da13d43888
+        released: '2026-12-28'
+        framework: '>=2.2.5,<4.0.0'
+        notes: Runs on KohakuTerrarium 3.0 and on 2.2.5 or later. The page of the running creatures and the removal of saved homes ask every creature, also when creatures run in a process of their own. When agy compacts its context by itself, KohakuTerrarium gives the memory notes again.
       - tag: v0.1.5
         commit: 0f3956c9ded688dbac9250b34c72778e7b0a5226
         released: '2026-12-27'
