@@ -55,6 +55,14 @@ re-builds `registry.yaml` and pushes it to `main`; Cloudflare Pages
 auto-deploys the site within a minute. Mirrors and clients pick
 up the new entry on their next 1-hour cache refresh.
 
+### Copies of your package
+
+GitHub cannot be reached from everywhere. So the KohakuTerrarium website
+(`terrarium.kohaku-lab.org`) keeps a copy of every listed version, just as
+it is in your repo, with its checksum. `kt install @your-package` takes it
+when GitHub does not answer or is very slow. You need not do anything for
+it, but your licence has to allow passing the files on.
+
 ### Updating an existing listing
 
 Open a PR editing `entries/<your-package>/entry.yaml`. Add a new
@@ -72,7 +80,9 @@ yanked versions when picking the newest compatible one.
 ### Removing the whole listing
 
 PR deleting the entire `entries/<your-package>/` directory.
-Mention "withdrawing package" in the PR title.
+Mention "withdrawing package" in the PR title. The copies on the
+KohakuTerrarium website go with the next build of that site; say so in
+the PR if they have to go at once.
 
 ## Improving the marketplace
 

@@ -61,8 +61,8 @@
           <input v-model="form.homepage" type="url" class="input-field" placeholder="https://example.com" />
         </FieldRow>
 
-        <FieldRow label="Framework constraint" hint="PEP 440 / semver-style. Defaults to >=1.5.0,<2.0.0.">
-          <input v-model="form.framework" type="text" class="input-field font-mono" placeholder=">=1.5.0,<2.0.0" />
+        <FieldRow label="Framework constraint" hint="PEP 440 / semver-style. Defaults to >=2.2.0,<4.0.0.">
+          <input v-model="form.framework" type="text" class="input-field font-mono" placeholder=">=2.2.0,<4.0.0" />
         </FieldRow>
 
         <div class="border-t border-warm-200 dark:border-warm-700 pt-4">
@@ -107,6 +107,7 @@
             <li>Make sure your repo's <code>kohaku.yaml</code> declares the same <code>name</code>.</li>
             <li>If you want to list a tagged release, push the git tag first — the validator confirms it exists. Untagged packages list as <code>main</code>-tracking.</li>
             <li>The PR CI validates the schema, SPDX licence, and that the tag exists. Errors show on the PR.</li>
+            <li>The KohakuTerrarium website keeps a copy of every listed version, for people who cannot reach GitHub. Your licence has to allow that.</li>
             <li>You don't need to fill the commit hash — CI resolves it from the tag.</li>
           </ul>
         </section>
@@ -134,7 +135,7 @@ const form = ref({
   author: auth.user?.login || "",
   license: "MIT",
   homepage: "",
-  framework: ">=1.5.0,<2.0.0",
+  framework: ">=2.2.0,<4.0.0",
   versionTag: "v0.1.0",
   versionDate: new Date().toISOString().slice(0, 10),
   versionNotes: "",
@@ -182,7 +183,7 @@ const probe = reactive({
       maybeSet("name", projected.name, "")
       maybeSet("description", projected.description, "")
       maybeSet("license", projected.license, "MIT")
-      maybeSet("framework", projected.framework, ">=1.5.0,<2.0.0")
+      maybeSet("framework", projected.framework, ">=2.2.0,<4.0.0")
       maybeSet("homepage", projected.homepage, "")
       if (projected.tags.length > 0 && !tagsString.value.trim()) {
         tagsString.value = projected.tags.join(", ")
