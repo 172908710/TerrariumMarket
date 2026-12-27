@@ -1,5 +1,5 @@
 schema_version: 1
-generated: '2026-12-26T18:24:57.881Z'
+generated: '2026-12-27T12:14:46.538Z'
 source: https://raw.githubusercontent.com/Kohaku-Lab/TerrariumMarket/main/registry.yaml
 maintainers:
   - github: Kohaku-Blueleaf
@@ -16,6 +16,11 @@ packages:
     license: Apache-2.0
     framework: '>=2.2.5,<3.0.0'
     versions:
+      - tag: v0.1.4
+        commit: 3591149fc8546bc3461a51c13e00c89d56db2e3e
+        released: '2026-12-27'
+        framework: '>=2.2.5,<4.0.0'
+        notes: Runs on KohakuTerrarium 3.0 and on 2.2.5 or later. The page of the running creatures and the removal of saved homes ask every creature, also when creatures run in a process of their own. When agy compacts its context by itself, KohakuTerrarium gives the memory notes again.
       - tag: v0.1.2
         commit: b33d6ed47be36f9e07c4fdcc89268ccd415e834d
         released: '2026-12-16'
@@ -43,6 +48,11 @@ packages:
     homepage: https://github.com/Kohaku-Lab/kt-biome
     framework: '>=2.2.0,<3.0.0'
     versions:
+      - tag: v4.2.0
+        commit: 3140906306bceed6f3e789882ce4c6649d1ed9d2
+        released: '2026-12-27'
+        framework: '>=3.0.0rc0,<4.0.0'
+        notes: 'Made for KohakuTerrarium 3.0; 4.1.1 stays for 2.2. Gone: cost_tracker, termination_goal, pev_verifier, checkpoint, circuit_breaker and seamless_memory; a config that names one still starts. If you had a limit in dollars with budget_usd, set cost_budget in KohakuTerrarium''s plugin budget; the creature tells you the line. New: Discord, Telegram and QQ as chat apps of a Gems, the canvas for general, swe and researcher, and the plugins agentic_memory, project_agents and todo (by SLAPaper). The full list is in CHANGELOG.md.'
       - tag: v4.1.1
         commit: 86b8417894648e945636c6c7c3d99a9fbf68561d
         released: '2026-12-16'
@@ -202,6 +212,11 @@ packages:
     license: Apache-2.0
     framework: '>=2.2.4,<3.0.0'
     versions:
+      - tag: v0.1.2
+        commit: b7e2e39e92ab2209ad451d7a0ffedf8155be209e
+        released: '2026-12-27'
+        framework: '>=2.2.4,<4.0.0'
+        notes: Runs on KohakuTerrarium 3.0 and on 2.2. The list of the MCP servers that are not attached keeps the form it had before.
       - tag: v0.1.1
         commit: d0e4633d247fba99ca0d5ca057b9da74e5b02121
         released: '2026-11-25'
@@ -281,6 +296,11 @@ packages:
     license: Apache-2.0
     framework: '>=2.2.4,<3.0.0'
     versions:
+      - tag: v0.1.2
+        commit: c18372b6abf6c2b63d3cfed3939d254864d07368
+        released: '2026-12-27'
+        framework: '>=2.2.4,<4.0.0'
+        notes: Works with KohakuTerrarium 3.0 and with 2.2. Installing the server extra no longer replaces KohakuTerrarium 3.0 by a 2.x.
       - tag: v0.1.1
         commit: 4063db007161ef6e1e648c3de3e3d2fa8df4e77e
         released: '2026-11-26'
@@ -299,6 +319,11 @@ packages:
     homepage: https://github.com/Kohaku-Lab/kt-template
     framework: '>=2.2.0,<3.0.0'
     versions:
+      - tag: v0.3.0
+        commit: 9868f26efea688d710b34da563149471e8592428
+        released: '2026-12-27'
+        framework: '>=3.0.0rc0,<4.0.0'
+        notes: Needs KohakuTerrarium 3.0; 0.2.0 stays for 2.2. The templates no longer use the removed plan sub-agent and settings without effect.
       - tag: v0.2.0
         commit: 3386fa92d3391429c003cb89eeaf1f5af292c25f
         released: '2026-10-30'

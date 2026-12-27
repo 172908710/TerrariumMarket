@@ -6,6 +6,11 @@ author: KohakuBlueleaf
 license: Apache-2.0
 framework: ">=2.2.4,<3.0.0"
 versions:
+  - tag: v0.1.2
+    commit: c18372b6abf6c2b63d3cfed3939d254864d07368
+    released: "2026-12-27"
+    framework: ">=2.2.4,<4.0.0"
+    notes: "Works with KohakuTerrarium 3.0 and with 2.2. Installing the server extra no longer replaces KohakuTerrarium 3.0 by a 2.x."
   - tag: v0.1.1
     commit: 4063db007161ef6e1e648c3de3e3d2fa8df4e77e
     released: "2026-11-26"

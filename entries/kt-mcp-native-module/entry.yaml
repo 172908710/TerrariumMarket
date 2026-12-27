@@ -6,6 +6,11 @@ author: KohakuBlueleaf
 license: Apache-2.0
 framework: ">=2.2.4,<3.0.0"
 versions:
+  - tag: v0.1.2
+    commit: b7e2e39e92ab2209ad451d7a0ffedf8155be209e
+    released: "2026-12-27"
+    framework: ">=2.2.4,<4.0.0"
+    notes: "Runs on KohakuTerrarium 3.0 and on 2.2. The list of the MCP servers that are not attached keeps the form it had before."
   - tag: v0.1.1
     commit: d0e4633d247fba99ca0d5ca057b9da74e5b02121
     released: "2026-11-25"

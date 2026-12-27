@@ -7,6 +7,11 @@ license: LicenseRef-KohakuTerrarium-1.0
 homepage: https://github.com/Kohaku-Lab/kt-template
 framework: ">=2.2.0,<3.0.0"
 versions:
+  - tag: v0.3.0
+    commit: 9868f26efea688d710b34da563149471e8592428
+    released: "2026-12-27"
+    framework: ">=3.0.0rc0,<4.0.0"
+    notes: "Needs KohakuTerrarium 3.0; 0.2.0 stays for 2.2. The templates no longer use the removed plan sub-agent and settings without effect."
   - tag: v0.2.0
     commit: 3386fa92d3391429c003cb89eeaf1f5af292c25f
     released: "2026-10-30"
