@@ -1,9 +1,26 @@
 schema_version: 1
-generated: '2026-12-27T21:05:38.657Z'
+generated: '2026-12-28T10:47:56.147Z'
 source: https://raw.githubusercontent.com/Kohaku-Lab/TerrariumMarket/main/registry.yaml
 maintainers:
   - github: Kohaku-Blueleaf
 packages:
+  - name: kohaku-feishu-bot
+    repo: https://github.com/172908710/kohaku-feishu-bot
+    description: Put creatures into Feishu private and group chats, one creature per conversation, locked to three chat tools. Reads and draws pictures, set up in five steps on a settings page (Chinese UI).
+    tags:
+      - creatures
+      - plugins
+      - tools
+      - feishu
+      - chat-bot
+      - ui-extension
+    author: '172908710'
+    license: Apache-2.0
+    framework: '>=3.0.0,<4.0.0'
+    versions:
+      - tag: v0.3.1
+        released: '2026-12-28'
+        notes: 'First public release: long connection to Feishu without a public address, feishu_feed trigger, feishu_send / feishu_history / feishu_draw tools, a router that gives every conversation its own creature, a guard and a sandbox that cannot be switched off, settings page.'
   - name: kt-agy
     repo: https://github.com/Kohaku-Lab/kt-agy
     description: Runs your own signed-in Google Antigravity CLI (agy) as a KohakuTerrarium creature, through agy's supported interfaces (ACP, MCP, hooks, custom agents). Provides no login of its own.
