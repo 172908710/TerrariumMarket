@@ -6,6 +6,11 @@ author: KohakuBlueleaf
 license: Apache-2.0
 framework: ">=2.2.0,<3.0.0"
 versions:
+  - tag: v0.4.15
+    commit: 0134eac20fccbb13fa832c9f119377410fc7e277
+    released: "2026-12-29"
+    framework: ">=2.2.0,<4.0.0"
+    notes: "Other creatures no longer wait while large pictures, such as screenshots of a 4K screen, are made smaller for Claude, or while a long conversation is read and written. Before, everybody stood still meanwhile, with many new pictures for seconds. Several new pictures are ready sooner, and stopping a creature at its pictures ends its turn at once."
   - tag: v0.4.14
     commit: a30ae3f4c3adf4d82c8302cec145c68a7d29dfa2
     released: "2026-12-27"
