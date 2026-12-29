@@ -15,6 +15,9 @@ kt install @kohaku-feishu-bot
 kt config node set process same   # creatures have to run in the server's own process
 ```
 
+The second command is a setting of the whole installation, not of this package: it puts all
+creatures of the user into the server process.
+
 Restart KohakuTerrarium, then open Settings → 飞书机器人. The page leads through five steps: create the
 app and import its permissions, enter the credentials, subscribe to messages and publish, choose a
 model, start the router.
@@ -26,7 +29,9 @@ model, start the router.
 - `feishu_feed` delivers new chat to the creature, `feishu_send` answers (text, quotes, @-mentions,
   pictures), `feishu_history` reads earlier chat of the same conversation.
 - `feishu_draw` draws a picture or edits one that was sent in the chat, through the image endpoint of
-  the model's provider. It is on by default and can be switched off on the settings page.
+  the model's provider. It is on by default and can be switched off on the settings page. There is no
+  limit on the number of pictures: everyone who can use the bot can have it draw, on the owner's
+  model quota.
 - In private chats, 停 stops the running answer and 新对话 starts over.
 
 ## Safety

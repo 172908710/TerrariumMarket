@@ -1,5 +1,5 @@
 schema_version: 1
-generated: '2026-12-28T23:42:09.119Z'
+generated: '2026-12-29T02:31:19.109Z'
 source: https://raw.githubusercontent.com/Kohaku-Lab/TerrariumMarket/main/registry.yaml
 maintainers:
   - github: Kohaku-Blueleaf
@@ -18,12 +18,9 @@ packages:
     license: Apache-2.0
     framework: '>=3.0.0,<4.0.0'
     versions:
-      - tag: v0.3.2
+      - tag: v0.3.3
         released: '2026-12-28'
-        notes: A picture the bot draws is shown in the chat on KohakuTerrarium's page, as a card with only that picture. The card is not part of what the model reads, so it costs nothing more. Before, the chat there held one line of text.
-      - tag: v0.3.1
-        released: '2026-12-28'
-        notes: 'First public release: long connection to Feishu without a public address, feishu_feed trigger, feishu_send / feishu_history / feishu_draw tools, a router that gives every conversation its own creature, a guard and a sandbox that cannot be switched off, settings page.'
+        notes: 'First listed version: long connection to Feishu without a public address, feishu_feed trigger, feishu_send / feishu_history / feishu_draw tools, a router that gives every conversation its own creature, a guard and a sandbox that cannot be switched off, settings page. A picture the bot draws is shown in the chat on KohakuTerrarium''s page. Pictures are opened only as PNG, JPEG, WEBP or GIF.'
   - name: kt-agy
     repo: https://github.com/Kohaku-Lab/kt-agy
     description: Runs your own signed-in Google Antigravity CLI (agy) as a KohakuTerrarium creature, through agy's supported interfaces (ACP, MCP, hooks, custom agents). Provides no login of its own.
