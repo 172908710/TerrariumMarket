@@ -1,0 +1,12 @@
+name: kt-tinyasr
+repo: https://github.com/Kohaku-Lab/kt-tinyasr
+description: "Speak into the message box with TinyASR: 75 languages, about 35 MB each, on your own computer without a graphics card."
+tags: [plugins, voice, speech, ui-extension]
+author: KohakuBlueleaf
+license: GPL-3.0-or-later
+framework: ">=3.0.0"
+versions:
+  - tag: v0.1.0
+    commit: b730e713c0fdbd78df6648ddfa2e50eaf3c4f13b
+    released: "2026-12-29"
+    notes: "First version. Settings → TinyASR downloads the languages you want; then press the microphone in the message box and speak. Windows, Linux and macOS."
