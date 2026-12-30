@@ -1,5 +1,5 @@
 schema_version: 1
-generated: '2026-12-30T11:06:25.353Z'
+generated: '2026-12-30T12:10:35.068Z'
 source: https://raw.githubusercontent.com/Kohaku-Lab/TerrariumMarket/main/registry.yaml
 maintainers:
   - github: Kohaku-Blueleaf
@@ -402,6 +402,23 @@ packages:
         commit: b730e713c0fdbd78df6648ddfa2e50eaf3c4f13b
         released: '2026-12-29'
         notes: First version. Settings → TinyASR downloads the languages you want; then press the microphone in the message box and speak. Windows, Linux and macOS.
+  - name: kt-tinyasr-browser
+    repo: https://github.com/SLAPaper/kt-tinyasr-browser
+    description: Dictate or talk hands-free with TinyASR in your browser. Speech recognition runs on the device with the microphone, even when the KT host is remote.
+    tags:
+      - plugins
+      - voice
+      - speech
+      - ui-extension
+      - webassembly
+    author: SLAPaper
+    license: GPL-3.0-or-later
+    framework: '>=3.0.3'
+    versions:
+      - tag: v0.1.0
+        commit: 6048eb1406d2aa69efe61b417b455a8c41516969
+        released: '2026-12-30'
+        notes: First release. Download language packs in Settings → TinyASR Browser, then select TinyASR Browser in Settings → Voice.
   - name: kt-voice-input
     repo: https://github.com/Koishi-Star/kt-voice-input
     description: Configurable multi-provider speech-to-text input for KohakuTerrarium with per-user ASR profiles and API keys
