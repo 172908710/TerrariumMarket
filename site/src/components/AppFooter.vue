@@ -17,7 +17,7 @@
           Source
         </a>
         <a :href="`https://github.com/${REGISTRY_OWNER}/${REGISTRY_REPO}/blob/main/CONTRIBUTING.md`" target="_blank" rel="noopener noreferrer" class="text-warm-500 dark:text-warm-400 hover:text-iolite dark:hover:text-iolite-light"> Contribute </a>
-        <a href="https://github.com/Kohaku-Blueleaf/KohakuTerrarium" target="_blank" rel="noopener noreferrer" class="text-warm-500 dark:text-warm-400 hover:text-iolite dark:hover:text-iolite-light"> Framework </a>
+        <a :href="FRAMEWORK_URL" target="_blank" rel="noopener noreferrer" class="text-warm-500 dark:text-warm-400 hover:text-iolite dark:hover:text-iolite-light"> Framework </a>
         <router-link :to="{ name: 'about' }" class="text-warm-500 dark:text-warm-400 hover:text-iolite dark:hover:text-iolite-light"> About </router-link>
       </nav>
     </div>
@@ -25,5 +25,5 @@
 </template>
 
 <script setup>
-import { SITE_NAME, SITE_TAGLINE, REGISTRY_OWNER, REGISTRY_REPO } from "@/config"
+import { SITE_NAME, SITE_TAGLINE, FRAMEWORK_URL, REGISTRY_OWNER, REGISTRY_REPO } from "@/config"
 </script>

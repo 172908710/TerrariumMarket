@@ -8,19 +8,19 @@
 
     <div :class="depth === 0 ? 'p-4 sm:p-5' : ''">
       <div class="flex items-start gap-2.5">
-        <img v-if="comment.author?.avatarUrl" :src="comment.author.avatarUrl" alt="" class="rounded-full shrink-0 mt-0.5" :class="depth === 0 ? 'w-8 h-8' : 'w-5 h-5'" />
+        <img v-if="comment.author.avatarUrl" :src="comment.author.avatarUrl" alt="" class="rounded-full shrink-0 mt-0.5" :class="depth === 0 ? 'w-8 h-8' : 'w-5 h-5'" />
         <div class="flex-1 min-w-0">
           <div class="flex items-center gap-2 flex-wrap mb-1 text-[12px]" :class="{ 'sm:text-[13px] mb-1.5': depth === 0 }">
-            <a :href="comment.author?.url" target="_blank" rel="noopener noreferrer" class="font-semibold text-warm-800 dark:text-warm-200 hover:text-iolite dark:hover:text-iolite-light">
-              {{ comment.author?.login }}
+            <a :href="comment.author.url" target="_blank" rel="noopener noreferrer" class="font-semibold text-warm-800 dark:text-warm-200 hover:text-iolite dark:hover:text-iolite-light">
+              {{ comment.author.login }}
             </a>
             <span v-if="isOP" class="chip-iolite !text-[10px] !px-1.5">OP</span>
             <span class="text-warm-400 dark:text-warm-500">
               {{ formatRelative(comment.createdAt) }}
             </span>
-            <span v-if="comment.upvoteCount > 0" class="ml-auto inline-flex items-center gap-1 text-warm-400 dark:text-warm-500" title="Upvotes">
+            <span v-if="forum.upvotes[comment.id] > 0" class="ml-auto inline-flex items-center gap-1 text-warm-400 dark:text-warm-500" title="Upvotes">
               <span class="i-carbon-arrow-up text-[11px]" />
-              {{ comment.upvoteCount }}
+              {{ forum.upvotes[comment.id] }}
             </span>
           </div>
           <MarkdownRenderer :source="comment.body" />
@@ -49,8 +49,8 @@
         </button>
 
         <div v-if="replyOpen" class="mt-2 p-3 border border-warm-200 dark:border-warm-700 rounded-lg bg-warm-50/50 dark:bg-warm-950/30">
-          <textarea v-model="body" class="input-field min-h-[100px] font-mono text-[13px]" :placeholder="`Reply to ${comment.author?.login || 'this comment'}…`" />
-          <p v-if="depth > 0" class="text-[11px] text-warm-400 dark:text-warm-500 mt-1.5">GitHub nests replies one level — this posts to the same thread and mentions @{{ comment.author?.login }} for context.</p>
+          <textarea v-model="body" class="input-field min-h-[100px] font-mono text-[13px]" :placeholder="`Reply to ${comment.author.login}…`" />
+          <p v-if="depth > 0" class="text-[11px] text-warm-400 dark:text-warm-500 mt-1.5">GitHub nests replies one level — this posts to the same thread and mentions @{{ comment.author.login }} for context.</p>
           <div v-if="forum.postError" class="text-coral text-[12px] mt-1.5">
             {{ forum.postError?.message || String(forum.postError) }}
           </div>
@@ -92,9 +92,9 @@ const auth = useAuthStore()
 const replyOpen = ref(false)
 const body = ref("")
 
-const children = computed(() => props.comment.replies?.nodes || [])
+const children = computed(() => props.comment.replies)
 const anchorId = computed(() => (props.depth === 0 ? props.comment.id : props.replyAnchorId))
-const isOP = computed(() => Boolean(props.comment.author?.login) && props.comment.author.login === props.opLogin)
+const isOP = computed(() => props.comment.author.login === props.opLogin)
 
 const rootClass = computed(() => {
   if (props.depth === 0) {
@@ -114,7 +114,7 @@ async function submit() {
   if (!text) return
   // Replying to a reply: mirror GitHub's own convention — post to the
   // top-level thread, lead with a mention of who you're answering.
-  const mention = props.depth > 0 && props.comment.author?.login ? `@${props.comment.author.login} ` : ""
+  const mention = props.depth > 0 ? `@${props.comment.author.login} ` : ""
   try {
     await forum.postReply({
       discussionId: props.discussionId,

@@ -34,8 +34,8 @@ See [`CONTRIBUTING.md`](CONTRIBUTING.md) for the full walkthrough.
                   data
                    │
    ┌───────────────┴───────────────┐
-   │  registry.yaml + entries/*    │   GitHub Discussions
-   │  in this repo                 │   ← forum lives here
+   │  registry.yaml + entries/*    │   Forum: the GitHub Discussions
+   │  in this repo                 │   of this repo + KohakuTerrarium
    └───────────────────────────────┘
                    ▲
                    │ raw HTTPS
@@ -68,5 +68,5 @@ before opening a PR.
 
 ## See also
 
-- [KohakuTerrarium framework repo](https://github.com/Kohaku-Blueleaf/KohakuTerrarium)
-- [Framework docs](https://github.com/Kohaku-Blueleaf/KohakuTerrarium/tree/main/docs)
+- [KohakuTerrarium framework repo](https://github.com/Kohaku-Lab/KohakuTerrarium)
+- [Framework docs](https://github.com/Kohaku-Lab/KohakuTerrarium/tree/main/docs)

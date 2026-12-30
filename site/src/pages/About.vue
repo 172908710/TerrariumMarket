@@ -5,14 +5,18 @@
     <div class="card p-6 mb-6">
       <p class="text-[14px] text-warm-700 dark:text-warm-300 leading-relaxed mb-4">
         {{ SITE_NAME }} is the public marketplace for
-        <a href="https://github.com/Kohaku-Blueleaf/KohakuTerrarium" target="_blank" rel="noopener noreferrer" class="text-iolite dark:text-iolite-light hover:underline font-medium">KohakuTerrarium</a>
+        <a :href="FRAMEWORK_URL" target="_blank" rel="noopener noreferrer" class="text-iolite dark:text-iolite-light hover:underline font-medium">KohakuTerrarium</a>
         packages — creatures, terrariums, plugins, and tools the community has built.
       </p>
 
       <p class="text-[14px] text-warm-700 dark:text-warm-300 leading-relaxed mb-4">
         The registry is just a single YAML file in
         <a :href="`https://github.com/${REGISTRY_OWNER}/${REGISTRY_REPO}`" target="_blank" rel="noopener noreferrer" class="text-iolite dark:text-iolite-light hover:underline font-mono">{{ REGISTRY_OWNER }}/{{ REGISTRY_REPO }}</a
-        >. No database, no backend service. Submissions are PRs; the forum is GitHub Discussions on the same repo; auth is GitHub Device Flow.
+        >. No database, no backend service. Submissions are PRs; the forum shows the GitHub Discussions of
+        <template v-for="(place, i) in FORUM_PLACES" :key="place.key"
+          ><template v-if="i > 0">{{ i === FORUM_PLACES.length - 1 ? " and " : ", " }}</template
+          ><a :href="discussionsUrl(place)" target="_blank" rel="noopener noreferrer" class="text-iolite dark:text-iolite-light hover:underline font-mono">{{ place.owner }}/{{ place.repo }}</a></template
+        >; auth is GitHub Device Flow.
       </p>
 
       <p class="text-[14px] text-warm-700 dark:text-warm-300 leading-relaxed">
@@ -76,7 +80,7 @@
 import { onMounted } from "vue"
 
 import { useRegistryStore } from "@/stores/registry"
-import { SITE_NAME, REGISTRY_OWNER, REGISTRY_REPO } from "@/config"
+import { SITE_NAME, FORUM_PLACES, FRAMEWORK_URL, REGISTRY_OWNER, REGISTRY_REPO, discussionsUrl } from "@/config"
 
 const registry = useRegistryStore()
 

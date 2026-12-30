@@ -1,6 +1,7 @@
 /**
  * Relative timestamp formatting shared by the forum list + thread
- * pages.  Falls back to a locale date once the delta passes a day.
+ * pages, from an ISO string or milliseconds.  Falls back to a locale
+ * date once the delta passes a day.
  */
 export function formatRelative(iso) {
   if (!iso) return ""
