@@ -22,7 +22,7 @@
 - [ ] `versions[].tag` exists in the source repo
 - [ ] `README.md` is present and describes the package
 - [ ] License is a recognised SPDX identifier
-- [ ] I ran `npm run build-index` locally and committed the refreshed `registry.yaml` (or trust the CI to do it on merge)
+- [ ] `registry.yaml` is not part of this PR (it is rebuilt after the merge)
 
 ## Notes for the maintainer
 

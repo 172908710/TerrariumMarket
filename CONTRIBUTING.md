@@ -33,7 +33,8 @@ two distinct kinds of contribution:
 4. Add `README.md` with the long-form description; max ~1500 words.
    You can reference images at `entries/<your-package>/assets/*.png`
    (kept inside this repo so the site can always render them).
-5. Open a PR.
+5. Open a PR with these files only. Leave `registry.yaml` as it is: it
+   is rebuilt from the entries after the merge.
 
 The on-PR validator workflow runs automatically and checks:
 
