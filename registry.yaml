@@ -1,5 +1,5 @@
 schema_version: 1
-generated: '2026-12-30T14:08:41.907Z'
+generated: '2026-12-30T14:10:38.833Z'
 source: https://raw.githubusercontent.com/Kohaku-Lab/TerrariumMarket/main/registry.yaml
 maintainers:
   - github: Kohaku-Blueleaf
@@ -341,6 +341,22 @@ packages:
         released: '2026-10-28'
         framework: '>2.1.8,<3.0.0'
         notes: 'First release: QR / manual login, gateway hub with resume, qq_feed trigger, qq_send / qq_history / qq_sticker / qq_image_search tools, character and persona image, router for one creature per chat, guard plugins, dashboard UI.'
+  - name: kt-research
+    repo: https://github.com/arexychen/kt-research
+    description: Sources and decisions of a research project in plain files, for KohakuTerrarium. Checks that every quote stands in its original, and keeps a timeline in which later decisions end older ones.
+    tags:
+      - creatures
+      - tools
+      - skills
+      - research
+      - citations
+    author: arexychen
+    license: Apache-2.0
+    framework: '>=3.0.0,<4.0.0'
+    versions:
+      - tag: v0.6.0
+        released: '2026-12-30'
+        notes: First listing. The creature librarian, tools that confirm papers with Crossref, DataCite and arXiv and check quotes and claims, and a timeline of decisions. The page of the library is in Traditional Chinese.
   - name: kt-sandbox
     repo: https://github.com/Kohaku-Lab/kt-sandbox
     description: Hand files from a kt-sandbox sandbox, local or on another machine, to any tool as sandbox:<server>/<path>; the package of the kt-sandbox project.
