@@ -1,7 +1,8 @@
 # PR-time validation for new / edited package entries.
 #
 # What this checks:
-#   * registry.yaml regenerates cleanly from entries/*/entry.yaml
+#   * registry.yaml can be built from entries/*/entry.yaml; the PR need
+#     not contain it, build-index.yml commits it after the merge
 #     (folder name == name field, YAML parses, no schema violations)
 #   * Every entry.yaml passes the JSON Schema
 #   * SPDX license identifiers are recognised
@@ -38,7 +39,7 @@ jobs:
       - name: Install root deps
         run: npm ci
 
-      - name: Rebuild registry.yaml
+      - name: Build registry.yaml from the entries
         run: node scripts/build_index.mjs
 
       - name: Validate each entry against entry.schema.json
@@ -73,17 +74,6 @@ jobs:
             process.exit(bad === 0 ? 0 : 1)
           })
           '
-
-      - name: Check no uncommitted registry.yaml drift
-        run: |
-          # build_index.mjs stamps `generated:` with the wall clock, so a
-          # fresh rebuild always differs from the committed file by that one
-          # line — ignore it, or this check could never pass.
-          if ! git diff --exit-code --ignore-matching-lines="^generated:" registry.yaml; then
-            echo "::error::registry.yaml is out of date with entries/."
-            echo "Run 'npm run build-index' locally and commit the result."
-            exit 1
-          fi
 
   tags:
     runs-on: ubuntu-latest
