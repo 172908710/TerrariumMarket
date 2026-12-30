@@ -1,0 +1,12 @@
+name: kt-pi
+repo: https://github.com/1756141021/kt-pi
+description: Run your local Pi Coding Agent CLI (pi) as a KohakuTerrarium external creature over Pi's native RPC protocol and extension bridge. Provides no login of its own.
+tags: [creatures, plugins, llm-backend, external-creature, pi-coding-agent]
+author: "1756141021"
+license: Apache-2.0
+framework: ">=3.0.0,<4.0.0"
+versions:
+  - tag: v0.1.0
+    commit: 676c91f6c0e7e21ff2a0484ba6b5de1117496bc0
+    released: "2026-12-30"
+    notes: "First release: PiCreature, an external creature driven by your local Pi Coding Agent CLI over pi --mode rpc. Bridges KT tools, sub-agents, policy hooks (SandboxPlugin / PermGatePlugin), and confirm/select approvals through a zero-dependency Node.js loopback extension, with model discovery, thinking variants, mid-turn steering, interrupt, artifact image resolution, and /bud git-worktree session branching."
