@@ -1,8 +1,8 @@
 <template>
   <header class="sticky top-0 z-30 flex items-center gap-2 px-3 h-11 border-b border-warm-200 dark:border-warm-700 bg-white dark:bg-warm-900 shrink-0">
-    <!-- Brand mark — gradient + bubble-tea Kohaku overlay -->
+    <!-- The mark and the name. -->
     <router-link :to="{ name: 'browse' }" class="flex items-center gap-2 shrink-0" :title="SITE_NAME">
-      <BrandMark class="w-7 h-7 rounded-md shrink-0" />
+      <BrandMark class="w-7 h-7 shrink-0" />
       <span class="hidden sm:block text-sm font-semibold text-warm-700 dark:text-warm-200">
         {{ SITE_NAME }}
       </span>
