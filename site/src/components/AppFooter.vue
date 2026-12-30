@@ -2,7 +2,7 @@
   <footer class="border-t border-warm-200/60 dark:border-warm-700/60 bg-warm-50/50 dark:bg-warm-950/50 mt-12">
     <div class="container-page !py-6 flex flex-col sm:flex-row sm:items-center gap-4">
       <div class="flex items-center gap-3">
-        <img src="/kohaku-icon.png" alt="" class="w-7 h-7 rounded-md bg-warm-100 dark:bg-warm-900" />
+        <img src="/kohaku-icon.png" alt="" class="w-7 h-7" />
         <div class="text-[12px] text-warm-500 dark:text-warm-400 leading-tight">
           <div class="font-medium text-warm-700 dark:text-warm-300">{{ SITE_NAME }}</div>
           <div>{{ SITE_TAGLINE }}</div>
@@ -17,7 +17,7 @@
           Source
         </a>
         <a :href="`https://github.com/${REGISTRY_OWNER}/${REGISTRY_REPO}/blob/main/CONTRIBUTING.md`" target="_blank" rel="noopener noreferrer" class="text-warm-500 dark:text-warm-400 hover:text-iolite dark:hover:text-iolite-light"> Contribute </a>
-        <a href="https://github.com/Kohaku-Blueleaf/KohakuTerrarium" target="_blank" rel="noopener noreferrer" class="text-warm-500 dark:text-warm-400 hover:text-iolite dark:hover:text-iolite-light"> Framework </a>
+        <a :href="FRAMEWORK_URL" target="_blank" rel="noopener noreferrer" class="text-warm-500 dark:text-warm-400 hover:text-iolite dark:hover:text-iolite-light"> Framework </a>
         <router-link :to="{ name: 'about' }" class="text-warm-500 dark:text-warm-400 hover:text-iolite dark:hover:text-iolite-light"> About </router-link>
       </nav>
     </div>
@@ -25,5 +25,5 @@
 </template>
 
 <script setup>
-import { SITE_NAME, SITE_TAGLINE, REGISTRY_OWNER, REGISTRY_REPO } from "@/config"
+import { SITE_NAME, SITE_TAGLINE, FRAMEWORK_URL, REGISTRY_OWNER, REGISTRY_REPO } from "@/config"
 </script>

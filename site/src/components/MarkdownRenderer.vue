@@ -21,13 +21,14 @@ const props = defineProps({
 const rendered = computed(() => {
   if (!props.source) return ""
   const raw = marked.parse(props.source)
-  // DOMPurify whitelists tags + attributes by default — strips
-  // scripts, inline event handlers, javascript: URLs, etc.  Add
-  // explicit ALLOWED_TAGS only if we discover something legitimately
-  // missing; the default is sane.
+  // The text comes from strangers.  DOMPurify removes scripts, event
+  // handlers and javascript: URLs by itself; forbidden on top is what
+  // would let a text restyle the page, lie over it, or show a form.
   return DOMPurify.sanitize(raw, {
     USE_PROFILES: { html: true },
     ADD_ATTR: ["target", "rel"],
+    FORBID_TAGS: ["style", "form", "button", "select", "textarea", "dialog"],
+    FORBID_ATTR: ["style", "class", "id", "name", "autoplay", "popover"],
   })
 })
 </script>

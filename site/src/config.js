@@ -5,10 +5,46 @@
  * never hardcodes the upstream slug anywhere else.
  */
 
-// GitHub repo that hosts the data + Discussions forum.
+// GitHub repo that hosts the package registry.
 export const REGISTRY_OWNER = "Kohaku-Lab"
 export const REGISTRY_REPO = "TerrariumMarket"
 export const REGISTRY_BRANCH = "main"
+
+// GitHub repo of the framework the packages are for.
+export const FRAMEWORK_OWNER = "Kohaku-Lab"
+export const FRAMEWORK_REPO = "KohakuTerrarium"
+export const FRAMEWORK_URL = `https://github.com/${FRAMEWORK_OWNER}/${FRAMEWORK_REPO}`
+
+// The repositories whose GitHub Discussions the forum shows.  The
+// filter, the thread addresses (/forum/<key>/<number>) and the choice
+// in "New thread" all come from this list.
+export const FORUM_PLACES = [
+  {
+    key: "terrarium",
+    label: FRAMEWORK_REPO,
+    owner: FRAMEWORK_OWNER,
+    repo: FRAMEWORK_REPO,
+    purpose: "Questions, ideas and news about KohakuTerrarium itself.",
+    chip: "chip-amber",
+  },
+  {
+    key: "market",
+    label: "Market",
+    owner: REGISTRY_OWNER,
+    repo: REGISTRY_REPO,
+    purpose: "Packages: what you built, what you look for, and this site.",
+    chip: "chip-aqua",
+  },
+]
+
+export function forumPlace(key) {
+  return FORUM_PLACES.find((place) => place.key === key) || null
+}
+
+// The Discussions page of a place on GitHub.
+export function discussionsUrl(place) {
+  return `https://github.com/${place.owner}/${place.repo}/discussions`
+}
 
 // Raw URL to the canonical registry.yaml.  In dev (when
 // import.meta.env.DEV is true) the site fetches /__local__/registry.yaml

@@ -99,6 +99,7 @@ welcome; personal attacks are not.
 
 ## Questions
 
-Open a Discussion in this repo's **General** category, or post to
-the KohakuTerrarium framework repo if your question is about the
-framework itself.
+Ask in the [forum](https://terrahub.kohaku-lab.org/#/forum): choose
+**Market** for packages and this registry, **KohakuTerrarium** for
+the framework itself. Each thread is a GitHub Discussion of that
+repository.
