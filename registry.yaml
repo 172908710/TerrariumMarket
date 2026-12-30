@@ -1,5 +1,5 @@
 schema_version: 1
-generated: '2026-12-29T06:03:47.700Z'
+generated: '2026-12-30T03:04:35.844Z'
 source: https://raw.githubusercontent.com/Kohaku-Lab/TerrariumMarket/main/registry.yaml
 maintainers:
   - github: Kohaku-Blueleaf
@@ -75,6 +75,11 @@ packages:
     homepage: https://github.com/Kohaku-Lab/kt-biome
     framework: '>=2.2.0,<3.0.0'
     versions:
+      - tag: v4.2.1
+        commit: ebd5a0acae5cd332dcba2714e9493db501e38b49
+        released: '2026-12-29'
+        framework: '>=3.0.0rc0,<4.0.0'
+        notes: The creatures general, swe and researcher keep a member of their team for work that comes back, such as the review of every change, and give it the next piece, since it knows the earlier ones. The skill create-agent-connect-graph is now about writing a creature of your own that you keep; adding one that is there needs no skill any more.
       - tag: v4.2.0
         commit: 3140906306bceed6f3e789882ce4c6649d1ed9d2
         released: '2026-12-27'
