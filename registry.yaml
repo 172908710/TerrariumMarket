@@ -1,5 +1,5 @@
 schema_version: 1
-generated: '2026-12-30T06:00:48.104Z'
+generated: '2026-12-30T06:56:09.029Z'
 source: https://raw.githubusercontent.com/Kohaku-Lab/TerrariumMarket/main/registry.yaml
 maintainers:
   - github: Kohaku-Blueleaf
@@ -33,6 +33,11 @@ packages:
     license: Apache-2.0
     framework: '>=2.2.5,<3.0.0'
     versions:
+      - tag: v0.1.7
+        commit: 59b64112c09cf54033a31ca1e0aa2b11e5663533
+        released: '2026-12-30'
+        framework: '>=2.2.5,<4.0.0'
+        notes: Runs on KohakuTerrarium 3.0 and on 2.2.5 or later. The page of the running creatures and the removal of saved homes ask every creature, also when creatures run in a process of their own. When agy compacts its context by itself, KohakuTerrarium gives the memory notes again.
       - tag: v0.1.6
         commit: 7d4d49e6227de0b87df7043df5f390da13d43888
         released: '2026-12-28'
@@ -75,6 +80,11 @@ packages:
     homepage: https://github.com/Kohaku-Lab/kt-biome
     framework: '>=2.2.0,<3.0.0'
     versions:
+      - tag: v4.2.2
+        commit: 016cb47b12a3d4a46e46cf8da7d37ecf83b06d14
+        released: '2026-12-30'
+        framework: '>=3.0.0rc0,<4.0.0'
+        notes: The creatures general, swe and researcher keep a member of their team for work that comes back, such as the review of every change, and give it the next piece, since it knows the earlier ones. The skill create-agent-connect-graph is now about writing a creature of your own that you keep; adding one that is there needs no skill any more.
       - tag: v4.2.1
         commit: ebd5a0acae5cd332dcba2714e9493db501e38b49
         released: '2026-12-29'
@@ -127,6 +137,11 @@ packages:
     license: Apache-2.0
     framework: '>=2.2.0,<3.0.0'
     versions:
+      - tag: v0.4.16
+        commit: 01680368dc766bf2160bb46ef00e597e7658844c
+        released: '2026-12-30'
+        framework: '>=2.2.0,<4.0.0'
+        notes: Other creatures no longer wait while large pictures, such as screenshots of a 4K screen, are made smaller for Claude, or while a long conversation is read and written. Before, everybody stood still meanwhile, with many new pictures for seconds. Several new pictures are ready sooner, and stopping a creature at its pictures ends its turn at once.
       - tag: v0.4.15
         commit: 0134eac20fccbb13fa832c9f119377410fc7e277
         released: '2026-12-29'
