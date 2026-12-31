@@ -1,5 +1,5 @@
 schema_version: 1
-generated: '2026-12-30T14:10:38.833Z'
+generated: '2026-12-31T01:25:45.547Z'
 source: https://raw.githubusercontent.com/Kohaku-Lab/TerrariumMarket/main/registry.yaml
 maintainers:
   - github: Kohaku-Blueleaf
@@ -282,6 +282,23 @@ packages:
         commit: f1c3fc53a462679cbc26431c4d2e5b557382254d
         released: '2026-11-25'
         notes: 'First release: attach an MCP server''s tools as native tools at runtime with /mcp-native; they replace the built-in tools of the same name and restore them on detach. Needs KohakuTerrarium 2.2.4.'
+  - name: kt-pi
+    repo: https://github.com/1756141021/kt-pi
+    description: Run your local Pi Coding Agent CLI (pi) as a KohakuTerrarium external creature over Pi's native RPC protocol and extension bridge. Provides no login of its own.
+    tags:
+      - creatures
+      - plugins
+      - llm-backend
+      - external-creature
+      - pi-coding-agent
+    author: '1756141021'
+    license: Apache-2.0
+    framework: '>=3.0.0,<4.0.0'
+    versions:
+      - tag: v0.1.0
+        commit: 676c91f6c0e7e21ff2a0484ba6b5de1117496bc0
+        released: '2026-12-30'
+        notes: 'First release: PiCreature, an external creature driven by your local Pi Coding Agent CLI over pi --mode rpc. Bridges KT tools, sub-agents, policy hooks (SandboxPlugin / PermGatePlugin), and confirm/select approvals through a zero-dependency Node.js loopback extension, with model discovery, thinking variants, mid-turn steering, interrupt, artifact image resolution, and /bud git-worktree session branching.'
   - name: kt-qqbot
     repo: https://github.com/Kohaku-Lab/kt-qqbot
     description: Put a creature into QQ private and group chats. QR bot login, a qq_feed trigger and qq_send tool so it decides when to speak, stickers, image search, persona image, dashboard UI.
@@ -418,6 +435,23 @@ packages:
         commit: b730e713c0fdbd78df6648ddfa2e50eaf3c4f13b
         released: '2026-12-29'
         notes: First version. Settings → TinyASR downloads the languages you want; then press the microphone in the message box and speak. Windows, Linux and macOS.
+  - name: kt-tinyasr-browser
+    repo: https://github.com/SLAPaper/kt-tinyasr-browser
+    description: Dictate or talk hands-free with TinyASR in your browser. Speech recognition runs on the device with the microphone, even when the KT host is remote.
+    tags:
+      - plugins
+      - voice
+      - speech
+      - ui-extension
+      - webassembly
+    author: SLAPaper
+    license: GPL-3.0-or-later
+    framework: '>=3.0.3'
+    versions:
+      - tag: v0.1.0
+        commit: 6048eb1406d2aa69efe61b417b455a8c41516969
+        released: '2026-12-30'
+        notes: First release. Download language packs in Settings → TinyASR Browser, then select TinyASR Browser in Settings → Voice.
   - name: kt-voice-input
     repo: https://github.com/Koishi-Star/kt-voice-input
     description: Configurable multi-provider speech-to-text input for KohakuTerrarium with per-user ASR profiles and API keys
